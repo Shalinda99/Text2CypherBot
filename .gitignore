@@ -1,0 +1,20 @@
+# Build artifacts
+checkpoints/
+data/
+ 
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+ 
+# Model formats
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+ 
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
